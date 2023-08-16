@@ -21,6 +21,8 @@ Settings
 
 Overview
 
+## [Decomposition](https://miro.com/app/board/uXjVMA62bG4=/?share_link_id=116408402238)
+
 
 ## Determining the required types of testing:
 
