@@ -1,8 +1,6 @@
 # **Final project Example of QA Masa Course**
 
 
-***
-
 
 
 Main idea of the project was to test website of the bank (https://idemo.bspb.ru/). 
