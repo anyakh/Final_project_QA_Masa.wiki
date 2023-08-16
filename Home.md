@@ -11,3 +11,27 @@ The tasks were:
 2) To create checklist and write out test cases.
 3) To describe bugs in Jira.
 
+***
+
+## The list of priority functions and components that are involved in the work: 
+Authorization
+
+Payments
+
+Accounts
+
+Settings
+
+Overview
+
+***
+
+## Determining the required types of testing:
+
+GUI: Checking that all the graphical components are in the right place and function, that layout is correct. For example, that button “confirm” on the it’s spot and confirms the information.
+
+Functional: Examination the compliance of the system or component with the specified functional requirements. For example checking the ability to take credit or make a payment.
+
+Compatibility
+
+
