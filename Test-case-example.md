@@ -1,1 +1,0 @@
-# Test Case example: [END TO END test](https://team-7z6n.test-gear.io/browse/2208)
